@@ -1,0 +1,5 @@
+{
+  "name": "Video Poker Master: Jacks or Better",
+  "description": "An educational video poker simulator with real-time strategy analysis, hand construction, and an AI mentor powered by Gemini.",
+  "requestFramePermissions": []
+}
